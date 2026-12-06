@@ -1,6 +1,6 @@
 ## Date:6.12.2026
 
-#.# AIM:
+## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
 
 ## DESIGN STEPS:
